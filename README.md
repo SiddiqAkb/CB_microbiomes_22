@@ -1,2 +1,2 @@
 # arctic_daphnia_microbiomes
-Cambridge Bay Canada Arctic Daphnia microbiomes
+Arctic Daphnia microbiomes Cambridge Bay, Nunavut, Canada 
