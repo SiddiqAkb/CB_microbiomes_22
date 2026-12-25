@@ -1,2 +1,2 @@
-# CB_microbiomes_22
+# arctic_daphnia_microbiomes
 Cambridge Bay Arctic Daphnia microbiomes
